@@ -1,0 +1,86 @@
+{
+ "buffett": {
+  "file": "img/buffett.jpg",
+  "license": "Public domain",
+  "artist": "USA International Trade Administration",
+  "source": "https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_(cropped).jpg"
+ },
+ "graham": {
+  "file": "img/graham.jpg",
+  "license": "Public domain",
+  "artist": "AnonymousUnknown author",
+  "source": "https://commons.wikimedia.org/wiki/File:Benjamin_Graham_(1894-1976)_portrait_on_23_March_1950.jpg"
+ },
+ "munger": {
+  "file": "img/munger.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Nick",
+  "source": "https://commons.wikimedia.org/wiki/File:Charlie_Munger_(cropped).jpg"
+ },
+ "ackman": {
+  "file": "img/ackman.jpg",
+  "license": "CC BY 2.0",
+  "artist": "Senate Democrats",
+  "source": "https://commons.wikimedia.org/wiki/File:Valeant_Pharmaceuticals'_Business_Model_(headshot).jpg"
+ },
+ "wood": {
+  "file": "img/wood.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Caroline Wood",
+  "source": "https://commons.wikimedia.org/wiki/File:Cathie_Wood_ARK_Invest_Photo.jpg"
+ },
+ "marks": {
+  "file": "img/marks.jpg",
+  "license": "CC BY 2.0",
+  "artist": "kellywritershouse",
+  "source": "https://commons.wikimedia.org/wiki/File:Howard_Marks_2.17.12_(cropped).jpg"
+ },
+ "siegel": {
+  "file": "img/siegel.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Xuthoria",
+  "source": "https://commons.wikimedia.org/wiki/File:ASSA_2026_-_Jeremy_Siegel_02_(cropped).jpg"
+ },
+ "livermore": {
+  "file": "img/livermore.jpg",
+  "license": "Public domain",
+  "artist": "Acme Photo",
+  "source": "https://commons.wikimedia.org/wiki/File:Press_photo_of_Jesse_Livermore_in_1940_(cropped).jpg"
+ },
+ "livermore_s": {
+  "file": "img/livermore.jpg",
+  "license": "Public domain",
+  "artist": "Acme Photo",
+  "source": "https://commons.wikimedia.org/wiki/File:Press_photo_of_Jesse_Livermore_in_1940_(cropped).jpg"
+ },
+ "granville": {
+  "file": "img/granville.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Johanna Granville",
+  "source": "https://commons.wikimedia.org/wiki/File:Joseph_Granville-by-Johanna_Granville_(cropped).jpg"
+ },
+ "granville_s": {
+  "file": "img/granville.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "Johanna Granville",
+  "source": "https://commons.wikimedia.org/wiki/File:Joseph_Granville-by-Johanna_Granville_(cropped).jpg"
+ },
+ "dow": {
+  "file": "img/dow.jpg",
+  "license": "Public domain",
+  "artist": "작자 미상",
+  "source": "https://commons.wikimedia.org/wiki/File:Charles_Henry_Dow.jpg"
+ },
+ "williams": {
+  "file": "img/williams.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "JetSetJeri2",
+  "source": "https://commons.wikimedia.org/wiki/File:Larry_Williams_at_Mets_Stadium.jpg"
+ },
+ "bollinger": {
+  "file": "img/bollinger.jpg",
+  "license": "Public domain",
+  "artist": "Dorit Kehr",
+  "source": "https://commons.wikimedia.org/wiki/File:JohnBollinger.jpg"
+ }
+}
